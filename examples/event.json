@@ -1,0 +1,22 @@
+{
+  "name": "Fundy by the Sea",
+  "brand": "Fundy Fun Factory",
+  "mode": "Self-service",
+  "camera": "Simulation",
+  "live_view": "Off",
+  "live_port": 5513,
+  "printer": "Simulation",
+  "paper": "Auto (printer default)",
+  "layout": "Fit to page",
+  "countdown": 3,
+  "idle": 60,
+  "copies": 2,
+  "orientation": "Landscape",
+  "x": 50,
+  "y": 50,
+  "navy": "#08182e",
+  "teal": "#42ead4",
+  "storage": "C:\\Fundy\\Photos",
+  "overlay": "C:\\Fundy\\assets\\frame.png",
+  "logo": "C:\\Fundy\\assets\\logo.png"
+}
